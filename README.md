@@ -4,7 +4,7 @@
 
 - GitHub: [ZicoFxt](https://github.com/ZicoFxt)
 - Portafolio: [Ver mi portafolio](https://zicofxt.github.io/personal-portfolio/)
-
+- Task Manager: [Abrir task-manager]( https://zicofxt.github.io/Task-manager/)
 ---
 
 Proyecto desarrollado como parte de mi proceso de aprendizaje en desarrollo web.
