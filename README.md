@@ -1,5 +1,13 @@
-# Task Manager | ZicoFxt
+## Autor
 
+**ZicoFxt**
+
+- GitHub: [ZicoFxt](https://github.com/ZicoFxt)
+- Portafolio: [Ver mi portafolio](https://zicofxt.github.io/personal-portfolio/)
+
+---
+
+Proyecto desarrollado como parte de mi proceso de aprendizaje en desarrollo web.
 Aplicación web de gestión de tareas y productividad personal desarrollada íntegramente con **HTML5, CSS3 y JavaScript Vanilla**. Combina un flujo de trabajo intuitivo con un panel de analítica en tiempo real, filtros combinados y persistencia local mediante `LocalStorage`, todo bajo una interfaz minimalista en modo oscuro con acentos en cian.
 
 ---
